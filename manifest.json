@@ -1,0 +1,39 @@
+{
+  "theme_color": "#8936FF",
+  "background_color": "#2EC6FE",
+  "orientation": "portrait",
+  "display": "standalone",
+  "dir": "auto",
+  "lang": "it-IT",
+  "name": "MoneyConverter",
+  "short_name": "MConverter",
+  "start_url": "/",
+  "scope": "/",
+  "id": "money_converter",
+  "icons":[
+  {
+    "src": "icons/manifest-icon-192.maskable.png",
+    "sizes": "192x192",
+    "type": "image/png",
+    "purpose": "any"
+  },
+  {
+    "src": "icons/manifest-icon-192.maskable.png",
+    "sizes": "192x192",
+    "type": "image/png",
+    "purpose": "maskable"
+  },
+  {
+    "src": "icons/manifest-icon-512.maskable.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "any"
+  },
+  {
+    "src": "icons/manifest-icon-512.maskable.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "maskable"
+  }
+]
+}

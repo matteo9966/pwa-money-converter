@@ -1,0 +1,19 @@
+{
+  "name": "pwa-money-converter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "service-worker.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "workbox-sw": "^7.4.0"
+  },
+  "devDependencies": {
+    "workbox-cli": "^7.4.0"
+  }
+}
